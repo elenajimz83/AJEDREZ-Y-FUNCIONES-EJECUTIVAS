@@ -1,0 +1,29 @@
+AJEDREZ & MENTE — VERSIÓN 3.0
+
+QUÉ INCLUYE
+- Interfaz renovada y adaptable a ordenador, tableta y móvil.
+- Acceso mediante código anónimo (sin pedir nombre ni correo).
+- Siete actividades interactivas: memoria de trabajo, atención selectiva, control inhibitorio, flexibilidad cognitiva, planificación, memoria en tablero y razonamiento ajedrecístico.
+- Tres rondas por actividad, corrección inmediata y resumen.
+- Sesión guiada por las siete actividades.
+- Historial individual y panel de resultados local.
+- Exportación de resultados a CSV.
+
+CÓMO ABRIRLO
+1. Descomprime el ZIP.
+2. Abre la carpeta ajedrez_mente_3.
+3. Haz doble clic en index.html. Se abrirá en el navegador; no necesita instalación ni conexión a internet.
+4. Escribe un código anónimo (por ejemplo, PARTICIPANTE-01).
+
+IMPORTANTE: LIMITACIONES DE ESTA VERSIÓN
+- Los datos se guardan en localStorage, dentro del navegador y dispositivo utilizados. No se envían a ningún servidor.
+- Si 50–100 participantes usan dispositivos distintos, sus resultados NO se reúnen automáticamente. Cada participante tendría datos locales separados.
+- El panel de investigación solo muestra datos del navegador actual. No es un panel central privado para una administradora.
+- El código anónimo identifica el conjunto local de resultados, pero no es un sistema de autenticación seguro.
+- Las actividades son prototipos educativos creados para explorar ideas. No son pruebas psicológicas validadas ni permiten diagnosticar o medir clínicamente funciones cognitivas.
+- Los resultados pueden variar por dificultad, práctica, cansancio, dispositivo y otros factores. No deben interpretarse como conclusiones científicas por sí solos.
+
+ANTES DE HACER UN ESTUDIO REAL CON MENORES
+Consulta el diseño con tu profesor/a y el centro educativo. Define qué datos son estrictamente necesarios, informa a participantes y familias cuando corresponda y obtén las autorizaciones/consentimientos exigibles. No recojas nombres, correos, fechas de nacimiento ni información sensible. Para reunir datos de distintos dispositivos y restringir el acceso al equipo investigador hace falta una versión web con base de datos, controles de acceso y reglas de seguridad en el servidor; nunca deben incluirse claves privadas de administración en el código del navegador.
+
+Este prototipo funciona sin instalar nada y puede servir para probar el diseño y las actividades antes de desarrollar una versión de investigación real.
